@@ -6,7 +6,7 @@ Soy un profesional orientado al diseño de soluciones empresariales utilizando I
 
 Actualmente estoy desarrollando proyectos enfocados en:
 
-- 🍕 AI Operational Hub (Pizza Hut)
+- 🍕 AI Operational Hub 
 - 🏢 Atlas ERP
 - 🛰️ Vektra Platform
 - 🔍 OSINT Platform
